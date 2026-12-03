@@ -1,0 +1,218 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Academic portfolio of Neethu George, PhD Research Scholar in Information Technology and computer science educator.">
+<title>Neethu George | Academic Portfolio</title>
+<style>
+:root{
+ --bg:#f5f7fb;--surface:#fff;--surface2:#edf2f7;--ink:#15243b;--muted:#64748b;
+ --line:#dce4ee;--accent:#087f8c;--accent2:#e18b67;--navy:#10233f;--shadow:0 18px 45px rgba(18,38,63,.09);
+ --radius:20px
+}
+[data-theme="dark"]{
+ --bg:#0b1321;--surface:#111e30;--surface2:#192941;--ink:#edf4ff;--muted:#a6b6cc;
+ --line:#2b3d57;--accent:#68d4cf;--accent2:#ffb18e;--navy:#081425;--shadow:0 18px 45px rgba(0,0,0,.25)
+}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.65 Inter,ui-sans-serif,system-ui,-apple-system,"Segoe UI",sans-serif;transition:background .2s,color .2s}
+a{color:inherit;text-decoration:none}button{font:inherit;cursor:pointer}
+.wrap{max-width:1160px;margin:auto;padding:0 24px}
+header{position:sticky;top:0;z-index:10;background:color-mix(in srgb,var(--bg) 88%,transparent);backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}
+.nav{height:72px;display:flex;align-items:center;justify-content:space-between;gap:18px}
+.brand{font-weight:900;letter-spacing:.3px;font-size:17px}.brand span{color:var(--accent)}
+.navlinks{display:flex;align-items:center;gap:23px;font-size:13px;color:var(--muted);font-weight:700}
+.navlinks a:hover,.navlinks a.active{color:var(--accent)}
+.nav-actions{display:flex;gap:8px;align-items:center}
+.iconbtn,.menu-btn{border:1px solid var(--line);background:var(--surface);color:var(--ink);border-radius:11px;padding:9px 11px}
+.menu-btn{display:none}
+.hero{padding:78px 0 64px;background:linear-gradient(120deg,var(--navy),#173d55);color:#f4f8ff;position:relative;overflow:hidden}
+.hero:after{content:"";position:absolute;width:470px;height:470px;border:1px solid #ffffff20;border-radius:50%;right:-90px;top:-210px;box-shadow:0 0 0 48px #ffffff08,0 0 0 96px #ffffff06}
+.hero-grid{display:grid;grid-template-columns:1.4fr .6fr;gap:50px;align-items:center;position:relative;z-index:1}
+.kicker{color:#82ded6;text-transform:uppercase;letter-spacing:2.2px;font-size:11px;font-weight:850}
+h1{font-size:clamp(40px,6vw,68px);line-height:1.03;letter-spacing:-2.5px;margin:13px 0 17px}
+.hero p{color:#c8d6e7;max-width:680px;font-size:17px;margin:0 0 24px}
+.role{font-size:14px;color:#aee9e2;font-weight:700;margin-bottom:8px}
+.hero-buttons{display:flex;gap:10px;flex-wrap:wrap}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;padding:11px 16px;border-radius:11px;font-size:13px;font-weight:800;border:1px solid transparent;transition:.18s}
+.btn.primary{background:#83e0d5;color:#09232d}.btn.outline{border-color:#ffffff55;color:#fff;background:#ffffff0c}
+.btn:hover{transform:translateY(-2px);filter:brightness(1.04)}
+.profile-card{justify-self:end;width:min(100%,280px);padding:15px;border:1px solid #ffffff35;border-radius:25px;background:#ffffff12;backdrop-filter:blur(10px);box-shadow:0 24px 50px #0003}
+.portrait{display:block;width:100%;height:300px;object-fit:cover;object-position:center 20%;border-radius:17px;background:linear-gradient(135deg,#80d8d0,#f1b18e)}
+.initials{display:grid;place-items:center;color:#10233f;font-size:76px;font-weight:900;letter-spacing:-5px}
+.profile-caption{padding:12px 4px 2px}.profile-caption strong{display:block;font-size:16px}.profile-caption span{font-size:12px;color:#c6d7e7}
+.quickfacts{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-top:-28px;position:relative;z-index:2}
+.fact{background:var(--surface);border:1px solid var(--line);box-shadow:var(--shadow);padding:17px 18px;border-radius:15px}
+.fact strong{display:block;font-size:22px;color:var(--accent);line-height:1.2}.fact span{font-size:12px;color:var(--muted);font-weight:650}
+section{padding:66px 0 0;scroll-margin-top:80px}
+.section-head{display:flex;justify-content:space-between;align-items:end;gap:20px;margin-bottom:23px}
+.eyebrow{color:var(--accent);font-size:11px;text-transform:uppercase;letter-spacing:2px;font-weight:900}
+h2{font-size:clamp(26px,4vw,36px);letter-spacing:-1px;margin:5px 0 0;line-height:1.15}
+.section-desc{color:var(--muted);max-width:600px;margin:9px 0 0}
+.card{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:22px;box-shadow:var(--shadow)}
+.about-grid{display:grid;grid-template-columns:1.2fr .8fr;gap:16px}
+.about-copy p{color:var(--muted);margin:0 0 13px}
+.taglist{display:flex;flex-wrap:wrap;gap:8px;margin-top:15px}
+.tag{border:1px solid var(--line);background:var(--surface2);padding:6px 10px;border-radius:30px;font-size:12px;color:var(--ink);font-weight:700}
+.focus-card{background:linear-gradient(145deg,var(--navy),#17485a);color:#fff;border:0}
+.focus-card .eyebrow{color:#85ded6}.focus-card p{color:#d0dfec}.focus-card h3{font-size:23px;line-height:1.2;margin:8px 0}
+.focus-card .tag{background:#ffffff12;border-color:#ffffff2a;color:#e6f7fa}
+.timeline{display:grid;gap:12px}
+.timeline-item{display:grid;grid-template-columns:145px 1fr;gap:18px;padding:18px 20px;background:var(--surface);border:1px solid var(--line);border-radius:15px}
+.date{color:var(--accent);font-weight:850;font-size:12px;padding-top:3px}
+.timeline-item h3{font-size:16px;margin:0 0 3px}.timeline-item p{color:var(--muted);font-size:13px;margin:0}
+.edu-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:13px}
+.edu-card .year{color:var(--accent);font-size:12px;font-weight:850}.edu-card h3{font-size:17px;margin:8px 0 4px}.edu-card p{margin:0;color:var(--muted);font-size:13px}
+.pub-grid{display:grid;grid-template-columns:1fr 1fr;gap:13px}
+.pub-card{position:relative}.pub-card .type{font-size:10px;color:var(--accent);font-weight:900;letter-spacing:1.3px;text-transform:uppercase}
+.pub-card h3{font-size:16px;line-height:1.35;margin:8px 0}.pub-card p{font-size:12px;color:var(--muted);margin:0}
+.activity-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:13px}
+.activity-card h3{margin:0 0 7px;font-size:15px}.activity-card p{margin:0;color:var(--muted);font-size:13px}
+.contact{background:var(--navy);color:#fff;border-radius:24px;padding:30px;display:grid;grid-template-columns:1fr auto;gap:20px;align-items:center}
+.contact p{color:#c8d8e8;margin:8px 0 0}.contact .eyebrow{color:#80ddd4}
+.contact-links{display:flex;flex-direction:column;gap:9px;align-items:flex-start}.contact-links a{color:#dff9f6;font-weight:750;font-size:13px}
+footer{padding:28px 0 35px;color:var(--muted);font-size:12px;text-align:center}
+.filterbar{display:flex;gap:7px;flex-wrap:wrap}.filter{background:var(--surface);border:1px solid var(--line);border-radius:30px;padding:7px 11px;color:var(--muted);font-size:11px;font-weight:800}.filter.active{background:var(--accent);border-color:var(--accent);color:#fff}
+.hidden{display:none!important}
+@media(max-width:800px){.hero-grid{grid-template-columns:1fr .55fr;gap:20px}.profile-card{width:210px}.portrait{height:230px}.navlinks{gap:12px}.about-grid{grid-template-columns:1fr}.edu-grid{grid-template-columns:1fr 1fr}}
+@media(max-width:650px){.wrap{padding:0 16px}.nav{height:64px}.menu-btn{display:block}.navlinks{display:none;position:absolute;top:64px;left:0;right:0;padding:14px 20px;background:var(--surface);border-bottom:1px solid var(--line);flex-direction:column;align-items:flex-start}.navlinks.open{display:flex}.hero{padding:52px 0 55px}.hero-grid{grid-template-columns:1fr}.profile-card{justify-self:start;width:180px}.portrait{height:190px}.quickfacts{grid-template-columns:1fr;margin-top:-20px}.fact{padding:12px 15px}.fact strong{font-size:19px}.timeline-item{grid-template-columns:1fr;gap:4px}.edu-grid,.pub-grid,.activity-grid{grid-template-columns:1fr}.section-head{align-items:flex-start;flex-direction:column}.contact{grid-template-columns:1fr;padding:23px}.contact-links{gap:7px}}
+@media print{header,.hero-buttons,.nav-actions,.filterbar,.contact-links button{display:none!important}body{background:#fff;color:#111}.hero{background:#fff;color:#111;padding:20px 0}.hero p,.profile-caption span{color:#444}.profile-card{display:none}.quickfacts{margin:0}.card,.fact,.timeline-item{box-shadow:none;break-inside:avoid}section{padding-top:25px}.contact{background:#fff;color:#111;border:1px solid #ccc}.contact p,.contact-links a{color:#333}}
+</style>
+</head>
+<body>
+<header>
+ <div class="wrap nav">
+  <a class="brand" href="#home">NEETHU<span>.</span></a>
+  <nav class="navlinks" id="navlinks" aria-label="Main navigation">
+   <a href="#about">About</a><a href="#experience">Experience</a><a href="#education">Education</a><a href="#publications">Publications</a><a href="#activities">Activities</a><a href="#contact">Contact</a>
+  </nav>
+  <div class="nav-actions">
+   <button class="iconbtn" id="themeBtn" aria-label="Toggle dark mode" title="Toggle theme">☾</button>
+   <button class="iconbtn" onclick="window.print()" title="Print portfolio">⤓</button>
+   <button class="menu-btn" id="menuBtn" aria-label="Open navigation">☰</button>
+  </div>
+ </div>
+</header>
+<main id="home">
+ <div class="hero">
+  <div class="wrap hero-grid">
+   <div>
+    <div class="kicker">Academic portfolio · Computer Science & Information Technology</div>
+    <div class="role">PhD Research Scholar · Division of Information Technology · SOE, CUSAT</div>
+    <h1>Neethu<br>George<span style="color:#80ddd4">.</span></h1>
+    <p>Educator and researcher with an academic background in Computer Science and Software Engineering, and a growing research focus on artificial intelligence in healthcare.</p>
+    <div class="hero-buttons">
+     <a class="btn primary" href="#contact">Get in touch ↗</a>
+     <a class="btn outline" href="#publications">Explore my work ↓</a>
+    </div>
+   </div>
+   <div class="profile-card">
+    <img class="portrait" src="data:image/jpeg;base64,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" alt="Neethu George portrait">
+    <div class="profile-caption"><strong>Neethu George</strong><span>Research · Teaching · Learning</span></div>
+   </div>
+  </div>
+ </div>
+ <div class="wrap">
+  <div class="quickfacts">
+   <div class="fact"><strong>10+ years</strong><span>Academic teaching experience*</span></div>
+   <div class="fact"><strong>UGC NET</strong><span>Computer Science & Applications · 2024</span></div>
+   <div class="fact"><strong>2 papers</strong><span>Conference publications listed in CV</span></div>
+  </div>
+ </div>
+
+ <section id="about" class="wrap">
+  <div class="section-head"><div><div class="eyebrow">01 / About</div><h2>Curious by nature.<br>Committed to learning.</h2></div></div>
+  <div class="about-grid">
+   <div class="card about-copy">
+    <p>I am Neethu George, a Computer Science educator and PhD Research Scholar in the Division of Information Technology at the School of Engineering, Cochin University of Science and Technology (CUSAT), Kochi.</p>
+    <p>My academic foundation is in Computer Science and Software Engineering. My teaching experience spans engineering institutions in Kerala, while my research interests connect artificial intelligence with healthcare and gut–brain-related disorders, particularly Alzheimer's disease.</p>
+    <p>I value clear teaching, interdisciplinary collaboration and research that addresses meaningful real-world problems.</p>
+    <div class="taglist"><span class="tag">Computer Science</span><span class="tag">Software Engineering</span><span class="tag">Artificial Intelligence</span><span class="tag">Healthcare AI</span><span class="tag">Academic Teaching</span></div>
+   </div>
+   <div class="card focus-card">
+    <div class="eyebrow">Current research direction</div>
+    <h3>AI for gut–brain-related disorders</h3>
+    <p>Exploring artificial intelligence approaches for prediction of gut–brain-related disorders, with a focus on Alzheimer's disease.</p>
+    <div class="taglist"><span class="tag">AI & Machine Learning</span><span class="tag">Gut–Brain Axis</span><span class="tag">Alzheimer's Disease</span><span class="tag">Healthcare Data</span></div>
+   </div>
+  </div>
+ </section>
+
+ <section id="experience" class="wrap">
+  <div class="section-head"><div><div class="eyebrow">02 / Experience</div><h2>Teaching journey</h2><p class="section-desc">Academic appointments recorded in the supplied curriculum vitae.</p></div></div>
+  <div class="timeline">
+   <article class="timeline-item"><div class="date">Apr 2022 – Apr 2023</div><div><h3>Assistant Professor (Contract)</h3><p>School of Engineering, Cochin University of Science and Technology (CUSAT)</p></div></article>
+   <article class="timeline-item"><div class="date">Aug 2019 – Aug 2021</div><div><h3>Assistant Professor (Ad hoc)</h3><p>College of Engineering, Trivandrum · Semester break in between</p></div></article>
+   <article class="timeline-item"><div class="date">Aug 2018 – Jun 2019</div><div><h3>Assistant Professor (Ad hoc)</h3><p>Rajiv Gandhi Institute of Technology, Pampady · Two appointment periods</p></div></article>
+   <article class="timeline-item"><div class="date">Jun 2015 – Jul 2018</div><div><h3>Assistant Professor</h3><p>VJEC, Kannur</p></div></article>
+   <article class="timeline-item"><div class="date">Jun 2014 – Apr 2015</div><div><h3>Assistant Professor (Ad hoc)</h3><p>Government Engineering College, Kannur</p></div></article>
+   <article class="timeline-item"><div class="date">Jul 2013 – Apr 2014</div><div><h3>Assistant Professor (Contract)</h3><p>L.B.S. Engineering College, Kasaragod</p></div></article>
+  </div>
+  <p class="small" style="color:var(--muted);font-size:11px;margin-top:10px">*The experience duration is an approximate summary of the appointments listed in the supplied CV; appointment periods include breaks and should not be interpreted as continuous service.</p>
+ </section>
+
+ <section id="education" class="wrap">
+  <div class="section-head"><div><div class="eyebrow">03 / Education</div><h2>Academic background</h2></div></div>
+  <div class="edu-grid">
+   <article class="card edu-card"><div class="year">2024</div><h3>UGC NET</h3><p>Computer Science and Applications<br>University Grants Commission</p></article>
+   <article class="card edu-card"><div class="year">2013</div><h3>M.E. · Software Engineering</h3><p>Anna University<br>SREC, Coimbatore</p></article>
+   <article class="card edu-card"><div class="year">2010</div><h3>B.Tech · Computer Science & Engineering</h3><p>Cochin University of Science and Technology (CUSAT)</p></article>
+  </div>
+ </section>
+
+ <section id="publications" class="wrap">
+  <div class="section-head"><div><div class="eyebrow">04 / Publications</div><h2>Conference publications</h2><p class="section-desc">Research papers listed in the supplied CV.</p></div>
+   <div class="filterbar"><button class="filter active" data-filter="all">All</button><button class="filter" data-filter="requirements">Requirements engineering</button><button class="filter" data-filter="model">Model checking</button></div>
+  </div>
+  <div class="pub-grid">
+   <article class="card pub-card" data-category="requirements"><div class="type">Conference · 2013</div><h3>Model based testcase generation from natural language requirements</h3><p>International Conference on Innovative Research in Engineering and Technology · Coimbatore · Jan 3–5, 2013 · Author: Neethu George</p></article>
+   <article class="card pub-card" data-category="model"><div class="type">IEEE International Conference · 2013</div><h3>Inconsistency and incompleteness detection in natural language using model-checking approach</h3><p>International Conference on Research and Development Prospects on Engineering & Technology (ICRDPET 2013) · Nagapattinam · Mar 29–30, 2013 · Author: Neethu George</p></article>
+  </div>
+ </section>
+
+ <section id="activities" class="wrap">
+  <div class="section-head"><div><div class="eyebrow">05 / Professional development</div><h2>Workshops & academic activities</h2></div></div>
+  <div class="activity-grid">
+   <article class="card activity-card"><h3>Workshop coordination</h3><p>Co-ordinator, Workshop on Python · VJEC, Kannur · 3–4 February 2017.</p></article>
+   <article class="card activity-card"><h3>Teaching & faculty development</h3><p>Short Term Course on Teaching Methodology (2013); Foundation Program 4.0, Infosys (2015).</p></article>
+   <article class="card activity-card"><h3>Computing & research training</h3><p>Graph Algorithms and Computational Geometry, RIT Kottayam (2016); BigData Research workshop, SOE CUSAT (2022).</p></article>
+   <article class="card activity-card"><h3>Additional academic programmes</h3><p>Nature Inspired Computing FDP, SOE CUSAT (2022); AICTE Online FDP on UHV (2022); DRDO-sponsored seminar on SVM (2012); RapidMiner workshop (2013).</p></article>
+  </div>
+ </section>
+
+ <section id="contact" class="wrap">
+  <div class="contact">
+   <div><div class="eyebrow">06 / Contact</div><h2>Let's connect.</h2><p>For academic collaboration, research discussions, teaching opportunities or professional enquiries, feel free to get in touch.</p></div>
+   <div class="contact-links">
+    <a href="mailto:georgeneethu15@gmail.com">✉ georgeneethu15@gmail.com</a>
+    <a href="tel:+919744456222">☎ +91 97444 56222</a>
+    <span style="font-size:12px;color:#b9cadd">Kanjirappally, Kottayam, Kerala, India</span>
+    <button class="btn primary" id="copyEmail" type="button">Copy email address</button>
+   </div>
+  </div>
+ </section>
+</main>
+<footer><div class="wrap">© <span id="year"></span> Neethu George · Academic Portfolio <br><span style="font-size:10px">Designed as a responsive, self-contained HTML portfolio.</span></div></footer>
+<script>
+const root=document.documentElement;
+const themeBtn=document.getElementById('themeBtn');
+themeBtn.addEventListener('click',()=>{const dark=root.getAttribute('data-theme')!=='dark';root.setAttribute('data-theme',dark?'dark':'light');themeBtn.textContent=dark?'☀':'☾';});
+const menuBtn=document.getElementById('menuBtn'),nav=document.getElementById('navlinks');
+menuBtn.addEventListener('click',()=>nav.classList.toggle('open'));
+nav.querySelectorAll('a').forEach(a=>a.addEventListener('click',()=>nav.classList.remove('open')));
+document.querySelectorAll('.filter').forEach(btn=>btn.addEventListener('click',()=>{
+ document.querySelectorAll('.filter').forEach(b=>b.classList.remove('active'));btn.classList.add('active');
+ document.querySelectorAll('.pub-card').forEach(card=>card.classList.toggle('hidden',btn.dataset.filter!=='all'&&card.dataset.category!==btn.dataset.filter));
+}));
+document.getElementById('copyEmail').addEventListener('click',async()=>{
+ const email='georgeneethu15@gmail.com',btn=document.getElementById('copyEmail');
+ try{await navigator.clipboard.writeText(email);btn.textContent='Email copied ✓';}
+ catch(e){btn.textContent=email;}
+ setTimeout(()=>btn.textContent='Copy email address',2200);
+});
+document.getElementById('year').textContent=new Date().getFullYear();
+const sections=[...document.querySelectorAll('main section[id]')],links=[...document.querySelectorAll('.navlinks a')];
+window.addEventListener('scroll',()=>{let current='';sections.forEach(s=>{if(window.scrollY>=s.offsetTop-140)current=s.id});links.forEach(a=>a.classList.toggle('active',a.getAttribute('href')==='#'+current));},{passive:true});
+</script>
+</body>
+</html>
